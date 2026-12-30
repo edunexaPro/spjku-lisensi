@@ -1,10 +1,11 @@
 {
-  "versi": "2.0.2",
+  "versi": "2.1.0",
   "tanggal": "2026-12-30",
-  "ukuran": 80035991,
-  "sidik": "4a29abad51dc9e8438065a973229883538abc528a92aac42afb24b533edc7419",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/installer-2.0.2/SPJKu-EDUNEXA-Setup.exe",
+  "ukuran": 80049399,
+  "sidik": "abdb084d18ab8f5a691f3792ce5fc9e61d993b036718c8c2268ac5f7999658f3",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/installer-2.1.0/SPJKu-EDUNEXA-Setup.exe",
   "perubahan": [
+    "Sambungkan HP lewat Wi-Fi atau hotspot untuk memotret nota dan kegiatan serta menandai kehadiran pembina, langsung tersimpan di laptop",
     "Kwitansi, A2, dan tanda terima barang memakai format baru, nama dan alamat penerima terisi otomatis",
     "Isian Penerima barang di menu Identitas",
     "Daftar hadir pembina, daftar hadir siswa, dan jurnal kegiatan ekskul dan lomba dipisah",
@@ -12,5 +13,5 @@
     "Ganti kata sandi di Pengaturan",
     "Hasil Periksa update ditampilkan sebagai pesan"
   ],
-  "izin": "IZIN-4W4YR-NMEE3-DFH1Z-X5TGN-1K51T-ETCCE-K8DG5-5R0WF-R3FNR-4MQFZ-M1JGT-Q44SV-QD13M-J5VP9-Y1BRT-D0370-VB9K9-M3FM1-FVZ4H-1PJFV-56G"
+  "izin": ""
 }
