@@ -1,9 +1,16 @@
 {
-  "versi": "2.0.1",
+  "versi": "2.0.2",
   "tanggal": "2026-12-30",
-  "ukuran": 80039333,
-  "sidik": "4371fa68e8cad6077b94d968ec0f99a9e7f57bd3ee7f7d9c759cdb1020644118",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/installer-2.0.1/SPJKu-EDUNEXA-Setup.exe",
-  "perubahan": ["Menu Update di Pengaturan untuk memeriksa, mengunduh, dan memasang versi baru", "Tulisan Ada versi baru di bagian atas saat update tersedia"],
+  "ukuran": 80035991,
+  "sidik": "4a29abad51dc9e8438065a973229883538abc528a92aac42afb24b533edc7419",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/installer-2.0.2/SPJKu-EDUNEXA-Setup.exe",
+  "perubahan": [
+    "Kwitansi, A2, dan tanda terima barang memakai format baru, nama dan alamat penerima terisi otomatis",
+    "Isian Penerima barang di menu Identitas",
+    "Daftar hadir pembina, daftar hadir siswa, dan jurnal kegiatan ekskul dan lomba dipisah",
+    "Bulan bisa diganti dari bagian atas di menu apa pun, dan bagian atas tetap terlihat saat digulir",
+    "Ganti kata sandi di Pengaturan",
+    "Hasil Periksa update ditampilkan sebagai pesan"
+  ],
   "izin": ""
 }
