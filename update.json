@@ -1,0 +1,9 @@
+{
+  "versi": "2.0.1",
+  "tanggal": "2026-12-30",
+  "ukuran": 80039333,
+  "sidik": "4371fa68e8cad6077b94d968ec0f99a9e7f57bd3ee7f7d9c759cdb1020644118",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/installer-2.0.1/SPJKu-EDUNEXA-Setup.exe",
+  "perubahan": ["Menu Update di Pengaturan untuk memeriksa, mengunduh, dan memasang versi baru", "Tulisan Ada versi baru di bagian atas saat update tersedia"],
+  "izin": ""
+}
