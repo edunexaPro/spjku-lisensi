@@ -1,10 +1,12 @@
 {
-  "versi": "2.1.0",
+  "versi": "2.1.1",
   "tanggal": "2026-12-30",
-  "ukuran": 80049399,
-  "sidik": "abdb084d18ab8f5a691f3792ce5fc9e61d993b036718c8c2268ac5f7999658f3",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/installer-2.1.0/SPJKu-EDUNEXA-Setup.exe",
+  "ukuran": 80057160,
+  "sidik": "f2ca8bde8738a3491c009ac8c83b0f2c316bdf603f16f83e60444222232dfc88",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/installer-2.1.1/SPJKu-EDUNEXA-Setup.exe",
   "perubahan": [
+    "Nama sekolah huruf besar hanya di kop, di tempat lain huruf biasa",
+    "Bulan di HP mengikuti laptop, dan ada pemberitahuan bila BKU bulan itu belum diimpor",
     "Sambungkan HP lewat Wi-Fi atau hotspot untuk memotret nota dan kegiatan serta menandai kehadiran pembina, langsung tersimpan di laptop",
     "Kwitansi, A2, dan tanda terima barang memakai format baru, nama dan alamat penerima terisi otomatis",
     "Isian Penerima barang di menu Identitas",
@@ -13,5 +15,5 @@
     "Ganti kata sandi di Pengaturan",
     "Hasil Periksa update ditampilkan sebagai pesan"
   ],
-  "izin": "IZIN-VV7AS-CFF18-FPCNK-3JR6G-3ZW6G-NH51B-156CE-04P4G-BQT26-4WQTM-PRY9C-9H2CB-9JH3Y-BEA3S-V59K3-P8V3Z-06KGP-9MA46-VFXGB-XE475-KHR"
+  "izin": ""
 }
