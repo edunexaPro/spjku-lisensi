@@ -1,0 +1,20 @@
+{
+  "versi": "8.0.0",
+  "tanggal": "2026-12-31",
+  "ukuran": 1414952,
+  "sidik": "496fbe688be34e414c5aacd86e1fcde8a45c5e8c0c09494f2276e710c92cacd3",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.0.0/tka.edxpatch",
+  "dasar": "8.0.0",
+  "pemasang": {
+    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.0.0/TKA-EDUNEXA-Setup.exe",
+    "ukuran": 20747912,
+    "sidik": "1716ddd845929e146abca7ca147964f5abd14e95ce84f92fa5a14e297312008d"
+  },
+  "perubahan": [
+    "Satu file Setup untuk semua sekolah, edisi Sekolah maupun Pusat",
+    "Lisensi memakai NPSN, jadi ganti laptop tidak perlu kode baru",
+    "Nama sekolah mengikuti lisensi di halaman siswa, kartu peserta, dan laporan",
+    "Pembaruan diunduh dari dalam aplikasi setelah diizinkan EDUNEXA"
+  ],
+  "izin": ""
+}
