@@ -1,20 +1,21 @@
 {
-  "versi": "8.1.3",
+  "versi": "8.1.4",
   "tanggal": "2027-01-01",
-  "ukuran": 1582746,
-  "sidik": "f8a90c5105760105872b286585b3342d80ed1c9446bec0a1483bd9f823f1b19a",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.3/tka.edxpatch",
+  "ukuran": 1605106,
+  "sidik": "f316b112f9dc604877b8d895e13340d97c91bc399e873613e68c21a399158129",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.4/tka.edxpatch",
   "dasar": "8.0.0",
   "pemasang": {
-    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.3/TKA-EDUNEXA-Setup.exe",
-    "ukuran": 20798422,
-    "sidik": "7ce4e0b587125bf139494a8b81cd67fc6fd3e6bea293a4afeb01bcae53c39dc5"
+    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.4/TKA-EDUNEXA-Setup.exe",
+    "ukuran": 20807531,
+    "sidik": "a5a1d5324d0a0c8a73b74a894c507cd237bcb2f679012ecb11d932981423bf7c"
   },
   "perubahan": [
-    "Kunci soal buatan AI dikerjakan ulang tanpa melihat kunci, dan soal yang berbeda dibuat ulang.",
-    "Rata-rata, median, modus, dan jangkauan dari data soal dihitung langsung oleh aplikasi.",
-    "Pembahasan yang bertentangan dengan kunci ditolak.",
-    "Soal yang masih meragukan diberi tanda merah Periksa kunci."
+    "Setiap soal diperiksa berdiri sendiri, sehingga soal yang datanya tidak lengkap ditolak.",
+    "AI pemeriksa memasukkan jawabannya kembali ke soal untuk memastikan angkanya cocok.",
+    "Hitungan dan angka statistik di pembahasan ikut diperiksa aplikasi.",
+    "Soal dengan gambar dan angka yang sama persis dibuat ulang.",
+    "Nomor dobel pada pilihan dihapus otomatis."
   ],
-  "izin": "IZIN-PF74F-BTX6D-81WF5-3ZQGQ-9JYN3-89TD9-MY481-JCZA3-SFYQC-ZJ824-GRDZR-1AZWQ-WSCHD-5QR60-Y5EGP-0XDR5-8XR40-Z7JCE-VC1TS-8HN90-1GG"
+  "izin": ""
 }
