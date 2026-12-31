@@ -1,16 +1,17 @@
 {
-  "versi": "8.0.1",
-  "tanggal": "2026-12-31",
-  "ukuran": 1395868,
-  "sidik": "a8a0908c58eaea68c9498605ee14d86b010619c8e2551b6d2e02273119a14280",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.0.1/tka.edxpatch",
+  "versi": "8.0.2",
+  "tanggal": "2027-01-01",
+  "ukuran": 1395992,
+  "sidik": "d5cbfe162b57a7a3ee17522e8da1a2da14b4e57e7866ab7028ca126c8b512771",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.0.2/tka.edxpatch",
   "dasar": "8.0.0",
   "pemasang": {
-    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.0.1/TKA-EDUNEXA-Setup.exe",
-    "ukuran": 20736133,
-    "sidik": "dddbdf71f045f9bb54b840a91cc228485edf9eb2b30b63b082bee0e0a5fb1436"
+    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.0.2/TKA-EDUNEXA-Setup.exe",
+    "ukuran": 20736923,
+    "sidik": "316f719f9462bfc90444730883dbf58d77823a7b0511cd9bf92b6debe35150ed"
   },
   "perubahan": [
+    "Tombol Buka administrator langsung ke halaman masuk admin, terpisah dari halaman peserta",
     "Aktivasi cukup menempel kode lisensi. Edisi dan nama sekolah mengikuti lisensi",
     "Kata sandi awal administrator: edunexa, bisa diganti di Pengaturan",
     "Satu file Setup untuk semua sekolah, edisi Sekolah maupun Pusat",
