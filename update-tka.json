@@ -1,14 +1,14 @@
 {
-  "versi": "8.1.0",
+  "versi": "8.1.1",
   "tanggal": "2027-01-01",
-  "ukuran": 1524832,
-  "sidik": "2b129c1c62051a76da96f82ad88269fbdfa3d3888a84943b353ce9f34ae371f2",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.0/tka.edxpatch",
+  "ukuran": 1534308,
+  "sidik": "4a54b9096cb373ee35d2c74b111dc6c639c7d5ab672090d2bbe88373bb30466b",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.1/tka.edxpatch",
   "dasar": "8.0.0",
   "pemasang": {
-    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.0/TKA-EDUNEXA-Setup.exe",
-    "ukuran": 20777106,
-    "sidik": "86469137a755276d2b49c99a74603c3e6b7bc73ed5eb7582b6a65f0bdfc6ac10"
+    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.1/TKA-EDUNEXA-Setup.exe",
+    "ukuran": 20779841,
+    "sidik": "b1396d3d92c50dd8621099ca7a3c89f081b969ed2d7906c8cacc6be04fa1745a"
   },
   "perubahan": [
     "Tersedia untuk SD dan SMP. Jenjang mengikuti lisensi",
