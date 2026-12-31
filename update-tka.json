@@ -1,22 +1,22 @@
 {
-  "versi": "8.0.2",
+  "versi": "8.0.3",
   "tanggal": "2027-01-01",
-  "ukuran": 1395992,
-  "sidik": "d5cbfe162b57a7a3ee17522e8da1a2da14b4e57e7866ab7028ca126c8b512771",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.0.2/tka.edxpatch",
+  "ukuran": 1415148,
+  "sidik": "278462fcde4222a10b20c5dd90ae8f20dba4766021dbb649d2d8467658887412",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.0.3/tka.edxpatch",
   "dasar": "8.0.0",
   "pemasang": {
-    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.0.2/TKA-EDUNEXA-Setup.exe",
-    "ukuran": 20736923,
-    "sidik": "316f719f9462bfc90444730883dbf58d77823a7b0511cd9bf92b6debe35150ed"
+    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.0.3/TKA-EDUNEXA-Setup.exe",
+    "ukuran": 20744828,
+    "sidik": "e91ae52f0971cbbc6137e2a926acd5b54150f4460578d950f8fbfa5dd6a145ac"
   },
   "perubahan": [
-    "Tombol Buka administrator langsung ke halaman masuk admin, terpisah dari halaman peserta",
-    "Aktivasi cukup menempel kode lisensi. Edisi dan nama sekolah mengikuti lisensi",
-    "Kata sandi awal administrator: edunexa, bisa diganti di Pengaturan",
-    "Satu file Setup untuk semua sekolah, edisi Sekolah maupun Pusat",
-    "Nama sekolah mengikuti lisensi di halaman siswa, kartu peserta, dan laporan",
-    "Pembaruan diunduh dari dalam aplikasi setelah diizinkan EDUNEXA"
+    "Hanya satu tryout berjalan. Siswa tidak perlu memilih paket",
+    "Paket yang pernah dijalankan bisa dilanjutkan atau diulang, nilai lama tetap tersimpan",
+    "Status setiap paket: belum pernah, sedang berjalan, atau pernah dijalankan",
+    "Halaman Jalankan Tryout dengan token besar dan riwayat",
+    "Menu dirapikan: Persiapan, Pelaksanaan Tryout, Tryout Bersama, Sistem",
+    "Tombol Buka administrator terpisah dari halaman peserta"
   ],
-  "izin": "IZIN-SNFHW-HWJSF-578A0-R39HJ-K2B5K-BM9GP-WBYCM-K2NN0-KPEH3-GYRER-ZWYE8-G92KH-V5PKQ-3QZB1-C2X9G-8ZCD1-2N7X8-4ZXTT-0ZCQS-CD9T7-YRG"
+  "izin": ""
 }
