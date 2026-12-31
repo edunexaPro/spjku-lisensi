@@ -1,22 +1,20 @@
 {
-  "versi": "8.1.2",
+  "versi": "8.1.3",
   "tanggal": "2027-01-01",
-  "ukuran": 1539100,
-  "sidik": "2112fdbfaf9bbf76e4d33f8b73ae4bcd3c2e22a57160508f95fac83e5b1c2a4a",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.2/tka.edxpatch",
+  "ukuran": 1582746,
+  "sidik": "f8a90c5105760105872b286585b3342d80ed1c9446bec0a1483bd9f823f1b19a",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.3/tka.edxpatch",
   "dasar": "8.0.0",
   "pemasang": {
-    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.2/TKA-EDUNEXA-Setup.exe",
-    "ukuran": 20781852,
-    "sidik": "143750dc56cfa8b7ff13cf1fbc98e6b08698277a7b7a74f018e9dc05a216bdd6"
+    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.3/TKA-EDUNEXA-Setup.exe",
+    "ukuran": 20798422,
+    "sidik": "7ce4e0b587125bf139494a8b81cd67fc6fd3e6bea293a4afeb01bcae53c39dc5"
   },
   "perubahan": [
-    "Gambar mata untuk melihat kata sandi",
-    "Cukup satu guliran di setiap layar. Tombol Simpan selalu terlihat",
-    "Layar soal di laptop: soal, waktu, dan tombol tetap terlihat saat bacaan digulir",
-    "Tersedia untuk SD dan SMP. Jenjang mengikuti lisensi",
-    "SMP: dua paket bawaan dan pembuat soal sesuai kisi-kisi SMP",
-    "Hanya satu tryout berjalan. Siswa tidak perlu memilih paket"
+    "Kunci soal buatan AI dikerjakan ulang tanpa melihat kunci, dan soal yang berbeda dibuat ulang.",
+    "Rata-rata, median, modus, dan jangkauan dari data soal dihitung langsung oleh aplikasi.",
+    "Pembahasan yang bertentangan dengan kunci ditolak.",
+    "Soal yang masih meragukan diberi tanda merah Periksa kunci."
   ],
-  "izin": "IZIN-8R8YA-N11QH-70655-JTFSR-RQVY7-69YGM-HAM6J-WRN2F-45AW2-PC6VN-7FKT4-4BRQY-ZZC4D-9QEBZ-VDVRF-BY59D-7QCTR-EZSZK-85QVH-GDHW9-Z48"
+  "izin": ""
 }
