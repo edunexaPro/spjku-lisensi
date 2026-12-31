@@ -1,22 +1,22 @@
 {
-  "versi": "8.0.3",
+  "versi": "8.1.0",
   "tanggal": "2027-01-01",
-  "ukuran": 1415148,
-  "sidik": "278462fcde4222a10b20c5dd90ae8f20dba4766021dbb649d2d8467658887412",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.0.3/tka.edxpatch",
+  "ukuran": 1524832,
+  "sidik": "2b129c1c62051a76da96f82ad88269fbdfa3d3888a84943b353ce9f34ae371f2",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.0/tka.edxpatch",
   "dasar": "8.0.0",
   "pemasang": {
-    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.0.3/TKA-EDUNEXA-Setup.exe",
-    "ukuran": 20744828,
-    "sidik": "e91ae52f0971cbbc6137e2a926acd5b54150f4460578d950f8fbfa5dd6a145ac"
+    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.0/TKA-EDUNEXA-Setup.exe",
+    "ukuran": 20777106,
+    "sidik": "86469137a755276d2b49c99a74603c3e6b7bc73ed5eb7582b6a65f0bdfc6ac10"
   },
   "perubahan": [
+    "Tersedia untuk SD dan SMP. Jenjang mengikuti lisensi",
+    "SMP: dua paket bawaan dan pembuat soal sesuai kisi-kisi SMP",
+    "SMP: gambar bidang koordinat, diagram garis, dan segitiga siku-siku",
     "Hanya satu tryout berjalan. Siswa tidak perlu memilih paket",
     "Paket yang pernah dijalankan bisa dilanjutkan atau diulang, nilai lama tetap tersimpan",
-    "Status setiap paket: belum pernah, sedang berjalan, atau pernah dijalankan",
-    "Halaman Jalankan Tryout dengan token besar dan riwayat",
-    "Menu dirapikan: Persiapan, Pelaksanaan Tryout, Tryout Bersama, Sistem",
-    "Tombol Buka administrator terpisah dari halaman peserta"
+    "Menu dirapikan: Persiapan, Pelaksanaan Tryout, Tryout Bersama, Sistem"
   ],
   "izin": ""
 }
