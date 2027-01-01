@@ -1,20 +1,20 @@
 {
-  "versi": "8.1.7",
+  "versi": "8.1.8",
   "tanggal": "2027-01-01",
-  "ukuran": 1695464,
-  "sidik": "9162ae14ced12bd8f29203d1a5b37a4cef44643c6f762887c73a7b9af061ab5e",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.7/tka.edxpatch",
+  "ukuran": 1709564,
+  "sidik": "21badd60b3e4f90a3ade6e81fcb188d295bcddf4be0ab6934639fab375e6824f",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.8/tka.edxpatch",
   "dasar": "8.0.0",
   "pemasang": {
-    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.7/TKA-EDUNEXA-Setup.exe",
-    "ukuran": 20835577,
-    "sidik": "52865bf69615a233b65228da3a6cb38fa994682801cd1818d6ba30123e77b467"
+    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.8/TKA-EDUNEXA-Setup.exe",
+    "ukuran": 20841444,
+    "sidik": "ca629440346ba06333c2d681020cf9bb70b7e74e06077f134a2c9cf96a727fb2"
   },
   "perubahan": [
-    "Gemini Flash memeriksa soal yang sudah jadi sambil soal berikutnya dibuat, sehingga paket lebih cepat selesai.",
-    "Dua model Flash bekerja bersamaan bila keduanya tersedia.",
-    "Layar menampilkan dua kemajuan: soal yang sudah dibuat dan soal yang sudah diperiksa.",
-    "Perkiraan waktu selesai disesuaikan dengan dua jalur itu."
+    "Angka soal yang diperiksa Gemini Flash naik satu demi satu, tidak lagi melompat 10.",
+    "Selama Flash menghitung, layar menampilkan jumlah soal yang sedang dihitung.",
+    "Gambar dicocokkan dengan cerita soal: garis bilangan dan bangun gabungan yang tidak sesuai dibuat ulang.",
+    "Flash diminta mencocokkan isi setiap gambar dengan teks dan pertanyaannya."
   ],
-  "izin": "IZIN-WPW2J-DFCM4-4DAMH-E7GQ2-ANCWS-X980R-B30P0-SWTQY-H11SH-68WMH-34RDE-BT97F-9P7Q4-G3N4Y-Z8YVY-QF7BD-BCV5S-Z7QQV-D2TXG-FWVFN-ME8"
+  "izin": ""
 }
