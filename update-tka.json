@@ -1,20 +1,21 @@
 {
-  "versi": "8.1.8",
+  "versi": "8.1.9",
   "tanggal": "2027-01-01",
-  "ukuran": 1709564,
-  "sidik": "21badd60b3e4f90a3ade6e81fcb188d295bcddf4be0ab6934639fab375e6824f",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.8/tka.edxpatch",
+  "ukuran": 1823126,
+  "sidik": "2f090a0b05056fa2b9be50d875304a8365609be14a1e6130abcf8fa11d52295c",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.9/tka.edxpatch",
   "dasar": "8.0.0",
   "pemasang": {
-    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.8/TKA-EDUNEXA-Setup.exe",
-    "ukuran": 20841444,
-    "sidik": "ca629440346ba06333c2d681020cf9bb70b7e74e06077f134a2c9cf96a727fb2"
+    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.9/TKA-EDUNEXA-Setup.exe",
+    "ukuran": 20895968,
+    "sidik": "94a0223018f2e702be7c0db9fa98ff0f112d79f3bbc74a07b9a950012fc96cb3"
   },
   "perubahan": [
-    "Angka soal yang diperiksa Gemini Flash naik satu demi satu, tidak lagi melompat 10.",
-    "Selama Flash menghitung, layar menampilkan jumlah soal yang sedang dihitung.",
-    "Gambar dicocokkan dengan cerita soal: garis bilangan dan bangun gabungan yang tidak sesuai dibuat ulang.",
-    "Flash diminta mencocokkan isi setiap gambar dengan teks dan pertanyaannya."
+    "Bank Paket Soal tampil baru: pilih paket lewat daftar Matematika dan Bahasa Indonesia, dengan keterangan pemakaiannya.",
+    "Ada pemberitahuan bila paket soal baru tersedia; sekali klik, paket masuk ke bank soal.",
+    "Paket EDUNEXA baru yang sudah diperiksa: Paket 2 untuk setiap mata pelajaran.",
+    "Hasil edit paket EDUNEXA disimpan sebagai paket sekolah, sehingga paket aslinya tetap utuh.",
+    "Generate, Buat manual, dan Impor Excel berada di bawah sebagai alternatif."
   ],
   "izin": ""
 }
