@@ -1,21 +1,21 @@
 {
-  "versi": "8.1.4",
+  "versi": "8.1.5",
   "tanggal": "2027-01-01",
-  "ukuran": 1605106,
-  "sidik": "f316b112f9dc604877b8d895e13340d97c91bc399e873613e68c21a399158129",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.4/tka.edxpatch",
+  "ukuran": 1650960,
+  "sidik": "c844221b938e8185eac145b9bacaee453067fd95384434d07c930f8b62bd794d",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.5/tka.edxpatch",
   "dasar": "8.0.0",
   "pemasang": {
-    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.4/TKA-EDUNEXA-Setup.exe",
-    "ukuran": 20807531,
-    "sidik": "a5a1d5324d0a0c8a73b74a894c507cd237bcb2f679012ecb11d932981423bf7c"
+    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.5/TKA-EDUNEXA-Setup.exe",
+    "ukuran": 20823114,
+    "sidik": "f3ae535ffb043bae3e02ba4b74daf7873f330bbebc7f7ec70f12c44bee3c7182"
   },
   "perubahan": [
-    "Setiap soal diperiksa berdiri sendiri, sehingga soal yang datanya tidak lengkap ditolak.",
-    "AI pemeriksa memasukkan jawabannya kembali ke soal untuk memastikan angkanya cocok.",
-    "Hitungan dan angka statistik di pembahasan ikut diperiksa aplikasi.",
-    "Soal dengan gambar dan angka yang sama persis dibuat ulang.",
-    "Nomor dobel pada pilihan dihapus otomatis."
+    "Paket yang sudah lengkap diperiksa sekali lagi oleh Gemini Flash, model yang lebih teliti: soal, kunci, gambar, dan pembahasannya.",
+    "Pembahasan yang keliru dibetulkan, dan soal yang cacat dibuat ulang atau diberi tanda Periksa kunci.",
+    "API Key tetap tersimpan setelah update dan berlaku untuk mode SD dan SMP.",
+    "Pengaturan menampilkan dengan jelas bila API Key sudah tersimpan.",
+    "Soal dengan beberapa jawaban benar selalu diberi tulisan Pilih semua jawaban yang benar."
   ],
-  "izin": "IZIN-Q01BW-PZKKW-CR4SR-E73ZQ-0WJKE-92MQ8-89852-JXNYD-S1TZW-7DHPN-T2B8V-3PY4W-Q7VX5-T0N7S-G9WE1-Y17VG-ENRGH-E1KPC-V27KF-ZHPFC-T30"
+  "izin": ""
 }
