@@ -1,10 +1,11 @@
 {
-  "versi": "2.1.1",
-  "tanggal": "2026-12-30",
-  "ukuran": 80057160,
-  "sidik": "f2ca8bde8738a3491c009ac8c83b0f2c316bdf603f16f83e60444222232dfc88",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/installer-2.1.1/SPJKu-EDUNEXA-Setup.exe",
+  "versi": "2.1.2",
+  "tanggal": "2027-01-01",
+  "ukuran": 80047761,
+  "sidik": "32fa664cc4476cdfc92354686f2df80bf1b773f75ddc156f6f234135cd932931",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/installer-2.1.2/SPJKu-EDUNEXA-Setup.exe",
   "perubahan": [
+    "Mendukung lisensi trial 7 hari",
     "Nama sekolah huruf besar hanya di kop, di tempat lain huruf biasa",
     "Bulan di HP mengikuti laptop, dan ada pemberitahuan bila BKU bulan itu belum diimpor",
     "Sambungkan HP lewat Wi-Fi atau hotspot untuk memotret nota dan kegiatan serta menandai kehadiran pembina, langsung tersimpan di laptop",
@@ -14,6 +15,5 @@
     "Bulan bisa diganti dari bagian atas di menu apa pun, dan bagian atas tetap terlihat saat digulir",
     "Ganti kata sandi di Pengaturan",
     "Hasil Periksa update ditampilkan sebagai pesan"
-  ],
-  "izin": "IZIN-TAT7H-P56V9-9ZRD7-TYTDE-FC02B-AXYCH-1FM6X-2D6V8-91YQ2-YMRSF-FC11M-QHJ2Q-TZ7AW-H8EHC-8C0H0-Y9A65-FTST4-0DVCZ-NJQMT-39RA1-0P0"
+  ]
 }
