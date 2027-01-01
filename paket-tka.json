@@ -1,9 +1,9 @@
 {
-  "kiriman": 3,
+  "kiriman": 4,
   "tanggal": "2027-01-01",
-  "ukuran": 358885,
-  "sidik": "e9ec620aed81b13e92adf47f9bcbdad5874508d741d0e9bd2172ed6c8b739139",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/paket-3/paket.edxsoal",
+  "ukuran": 446333,
+  "sidik": "4e377f6ad01258d4f63931ceee185dc12e3ce502a4b9609f9eb20c70a3d46936",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/paket-4/paket.edxsoal",
   "dasar": "8.1.9",
   "paket": {
     "SD-BIN-002": 1,
@@ -17,6 +17,9 @@
     "SD-BIN-010": 1,
     "SD-BIN-011": 1,
     "SD-BIN-012": 1,
+    "SD-BIN-013": 1,
+    "SD-BIN-014": 1,
+    "SD-BIN-015": 1,
     "SD-MAT-002": 1,
     "SD-MAT-003": 1,
     "SD-MAT-004": 1,
@@ -28,6 +31,9 @@
     "SD-MAT-010": 1,
     "SD-MAT-011": 1,
     "SD-MAT-012": 1,
+    "SD-MAT-013": 1,
+    "SD-MAT-014": 1,
+    "SD-MAT-015": 1,
     "SMP-BIN-002": 1,
     "SMP-BIN-003": 1,
     "SMP-BIN-004": 1,
@@ -39,6 +45,9 @@
     "SMP-BIN-010": 1,
     "SMP-BIN-011": 1,
     "SMP-BIN-012": 1,
+    "SMP-BIN-013": 1,
+    "SMP-BIN-014": 1,
+    "SMP-BIN-015": 1,
     "SMP-MAT-002": 1,
     "SMP-MAT-003": 1,
     "SMP-MAT-004": 1,
@@ -49,7 +58,10 @@
     "SMP-MAT-009": 1,
     "SMP-MAT-010": 1,
     "SMP-MAT-011": 1,
-    "SMP-MAT-012": 1
+    "SMP-MAT-012": 1,
+    "SMP-MAT-013": 1,
+    "SMP-MAT-014": 1,
+    "SMP-MAT-015": 1
   },
-  "izin": "IZIN-QPB5Q-K8V4E-7FDB0-8QRBV-6DX8N-N9JPB-28GZE-SK6JP-9YSYZ-SDJQD-9VB5Y-NFVTV-BDSMZ-WCYXR-W1FZ1-GYPXN-9CT0H-W3XM8-C9R5T-K77DQ-AG0"
+  "izin": ""
 }
