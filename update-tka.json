@@ -1,21 +1,20 @@
 {
-  "versi": "8.1.9",
+  "versi": "8.1.10",
   "tanggal": "2027-01-01",
-  "ukuran": 1823126,
-  "sidik": "2f090a0b05056fa2b9be50d875304a8365609be14a1e6130abcf8fa11d52295c",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.9/tka.edxpatch",
+  "ukuran": 4755267,
+  "sidik": "dcbb9b5bf3e78cbb5bddbbfe2fb2e529fd382dc7bc8e7c5deccb84b91b2aa70a",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.10/tka.edxpatch",
   "dasar": "8.0.0",
   "pemasang": {
-    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.9/TKA-EDUNEXA-Setup.exe",
-    "ukuran": 20895968,
-    "sidik": "94a0223018f2e702be7c0db9fa98ff0f112d79f3bbc74a07b9a950012fc96cb3"
+    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.10/TKA-EDUNEXA-Setup.exe",
+    "ukuran": 22580662,
+    "sidik": "15ab5c93f7be2a11626583557aa977bea9ffc94e3da8286fa18259a70d8f981b"
   },
   "perubahan": [
-    "Bank Paket Soal tampil baru: pilih paket lewat daftar Matematika dan Bahasa Indonesia, dengan keterangan pemakaiannya.",
-    "Ada pemberitahuan bila paket soal baru tersedia; sekali klik, paket masuk ke bank soal.",
-    "Paket EDUNEXA baru yang sudah diperiksa: Paket 2 untuk setiap mata pelajaran.",
-    "Hasil edit paket EDUNEXA disimpan sebagai paket sekolah, sehingga paket aslinya tetap utuh.",
-    "Generate, Buat manual, dan Impor Excel berada di bawah sebagai alternatif."
+    "Kini tersedia 60 paket soal yang sudah diperiksa untuk setiap mata pelajaran, SD dan SMP, langsung ada di Bank Paket Soal.",
+    "Pilihan paket pada Matematika dan Bahasa Indonesia lebih menonjol, dan warnanya mengikuti tema.",
+    "Soal Benar/Salah hasil Generate selalu berisi tepat 3 pernyataan.",
+    "Paket buatan sekolah, tryout, dan hasil peserta yang sudah ada tidak berubah."
   ],
-  "izin": "IZIN-5WYVB-1QJ8J-N1V6M-0QT5J-K0ESS-W0M4A-KJWMK-4TJ09-GB0BG-PDYSG-5FW60-REAGA-RAEGQ-D1MFP-S9CR4-KRKHP-8KG0M-6QDG2-XPFBA-XJ4EZ-RK0"
+  "izin": ""
 }
