@@ -1,9 +1,9 @@
 {
-  "kiriman": 1,
+  "kiriman": 2,
   "tanggal": "2027-01-01",
-  "ukuran": 133077,
-  "sidik": "bb8703243890e4c99e7a653d52bf6537ef0343e86d0f6da4caf0b708d11ef79e",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/paket-1/paket.edxsoal",
+  "ukuran": 218344,
+  "sidik": "83a47523a36b685b7c502b5a11dca04cd6b7fd92b26a8e40cba7f4e74473b7d0",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/paket-2/paket.edxsoal",
   "dasar": "8.1.9",
   "paket": {
     "SD-BIN-002": 1,
@@ -18,10 +18,19 @@
     "SMP-BIN-003": 1,
     "SMP-BIN-004": 1,
     "SMP-BIN-005": 1,
+    "SMP-BIN-006": 1,
+    "SMP-BIN-007": 1,
     "SMP-MAT-002": 1,
     "SMP-MAT-003": 1,
     "SMP-MAT-004": 1,
-    "SMP-MAT-005": 1
+    "SMP-MAT-005": 1,
+    "SMP-MAT-006": 1,
+    "SMP-MAT-007": 1,
+    "SMP-MAT-008": 1,
+    "SMP-MAT-009": 1,
+    "SMP-MAT-010": 1,
+    "SMP-MAT-011": 1,
+    "SMP-MAT-012": 1
   },
-  "izin": "IZIN-F2K29-NBNZT-MCWDD-N5J8T-SQJ19-R1796-3Z13Y-4JCD3-ZPNSY-6DKQG-G0W6E-CSGTM-24QMK-MFKVP-ZMQB9-YBZ4A-RJQ8R-1QB70-7YWNX-RQA94-3A0"
+  "izin": ""
 }
