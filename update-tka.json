@@ -1,21 +1,21 @@
 {
-  "versi": "8.1.5",
+  "versi": "8.1.6",
   "tanggal": "2027-01-01",
-  "ukuran": 1650960,
-  "sidik": "c844221b938e8185eac145b9bacaee453067fd95384434d07c930f8b62bd794d",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.5/tka.edxpatch",
+  "ukuran": 1676852,
+  "sidik": "381233a7ffc70b072c89c618adc0cda2907aca734f10754d5d3d40c2454d6669",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.6/tka.edxpatch",
   "dasar": "8.0.0",
   "pemasang": {
-    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.5/TKA-EDUNEXA-Setup.exe",
-    "ukuran": 20823114,
-    "sidik": "f3ae535ffb043bae3e02ba4b74daf7873f330bbebc7f7ec70f12c44bee3c7182"
+    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.6/TKA-EDUNEXA-Setup.exe",
+    "ukuran": 20828448,
+    "sidik": "e4aa189f3c6f386a4a7c67c15d40491793779a8d45a43ce9a6a8e49c4422d538"
   },
   "perubahan": [
-    "Paket yang sudah lengkap diperiksa sekali lagi oleh Gemini Flash, model yang lebih teliti: soal, kunci, gambar, dan pembahasannya.",
-    "Pembahasan yang keliru dibetulkan, dan soal yang cacat dibuat ulang atau diberi tanda Periksa kunci.",
-    "API Key tetap tersimpan setelah update dan berlaku untuk mode SD dan SMP.",
-    "Pengaturan menampilkan dengan jelas bila API Key sudah tersimpan.",
-    "Soal dengan beberapa jawaban benar selalu diberi tulisan Pilih semua jawaban yang benar."
+    "Saat membuat paket tampil perkiraan waktu selesai, misalnya ± 3 menit lagi, dan tahap yang sedang berjalan.",
+    "Soal yang cacat langsung dibetulkan oleh Gemini Flash, lalu dikerjakan ulang untuk memastikan kuncinya.",
+    "Bila server Google sibuk, pemeriksaan akhir dicoba lagi beberapa kali.",
+    "Nomor yang dibetulkan atau belum ditelaah diberi tanda dan tersimpan di paket.",
+    "Model Gemini lama yang sudah tidak tersedia tidak dicoba lagi."
   ],
-  "izin": "IZIN-TX85Y-90H0G-3BHC9-CG8E7-MJ7JG-TVXAA-E69SZ-ARD08-3TMC6-E0KCJ-TEMVF-ZPX9V-260DE-X989S-1R7VK-A670N-9WV7V-AFCQ3-M7EF9-A171X-PR0"
+  "izin": ""
 }
