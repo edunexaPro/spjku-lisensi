@@ -1,21 +1,20 @@
 {
-  "versi": "8.1.6",
+  "versi": "8.1.7",
   "tanggal": "2027-01-01",
-  "ukuran": 1676852,
-  "sidik": "381233a7ffc70b072c89c618adc0cda2907aca734f10754d5d3d40c2454d6669",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.6/tka.edxpatch",
+  "ukuran": 1695464,
+  "sidik": "9162ae14ced12bd8f29203d1a5b37a4cef44643c6f762887c73a7b9af061ab5e",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.7/tka.edxpatch",
   "dasar": "8.0.0",
   "pemasang": {
-    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.6/TKA-EDUNEXA-Setup.exe",
-    "ukuran": 20828448,
-    "sidik": "e4aa189f3c6f386a4a7c67c15d40491793779a8d45a43ce9a6a8e49c4422d538"
+    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.7/TKA-EDUNEXA-Setup.exe",
+    "ukuran": 20835577,
+    "sidik": "52865bf69615a233b65228da3a6cb38fa994682801cd1818d6ba30123e77b467"
   },
   "perubahan": [
-    "Saat membuat paket tampil perkiraan waktu selesai, misalnya ± 3 menit lagi, dan tahap yang sedang berjalan.",
-    "Soal yang cacat langsung dibetulkan oleh Gemini Flash, lalu dikerjakan ulang untuk memastikan kuncinya.",
-    "Bila server Google sibuk, pemeriksaan akhir dicoba lagi beberapa kali.",
-    "Nomor yang dibetulkan atau belum ditelaah diberi tanda dan tersimpan di paket.",
-    "Model Gemini lama yang sudah tidak tersedia tidak dicoba lagi."
+    "Gemini Flash memeriksa soal yang sudah jadi sambil soal berikutnya dibuat, sehingga paket lebih cepat selesai.",
+    "Dua model Flash bekerja bersamaan bila keduanya tersedia.",
+    "Layar menampilkan dua kemajuan: soal yang sudah dibuat dan soal yang sudah diperiksa.",
+    "Perkiraan waktu selesai disesuaikan dengan dua jalur itu."
   ],
-  "izin": "IZIN-SJMHD-TQJDW-YQEV5-R1Z1Y-RFH9N-BSVG1-NW3C9-NJH22-XWYJY-DB4YH-0MHVM-TR3SM-8EHC6-QHVX3-MWGBG-YBCY6-D7SYX-XGQ3S-328K0-WCG8N-XCR"
+  "izin": ""
 }
