@@ -1,17 +1,18 @@
 {
-  "versi": "8.1.10",
+  "versi": "8.1.11",
   "tanggal": "2027-01-01",
-  "ukuran": 4755267,
-  "sidik": "dcbb9b5bf3e78cbb5bddbbfe2fb2e529fd382dc7bc8e7c5deccb84b91b2aa70a",
-  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.10/tka.edxpatch",
+  "ukuran": 4760371,
+  "sidik": "fae0e4c17048401f3128b82f274a070203daaa9cb617b2fd633d34617ec5fe72",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.11/tka.edxpatch",
   "dasar": "8.0.0",
   "pemasang": {
-    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.10/TKA-EDUNEXA-Setup.exe",
-    "ukuran": 22580662,
-    "sidik": "15ab5c93f7be2a11626583557aa977bea9ffc94e3da8286fa18259a70d8f981b"
+    "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/tka-8.1.11/TKA-EDUNEXA-Setup.exe",
+    "ukuran": 22583853,
+    "sidik": "7a2dea4fcab9932bb593540a74cb8ca9de2e071e6ff8ebc5955f88e371ab6a47"
   },
   "perubahan": [
     "Kini tersedia 60 paket soal yang sudah diperiksa untuk setiap mata pelajaran, SD dan SMP, langsung ada di Bank Paket Soal.",
+    "Generate Matematika kini selalu memakai stimulus: cerita dan data di kiri, pertanyaan di kanan, seperti simulasi TKA resmi.",
     "Pilihan paket pada Matematika dan Bahasa Indonesia lebih menonjol, dan warnanya mengikuti tema.",
     "Soal Benar/Salah hasil Generate selalu berisi tepat 3 pernyataan.",
     "Paket buatan sekolah, tryout, dan hasil peserta yang sudah ada tidak berubah."
