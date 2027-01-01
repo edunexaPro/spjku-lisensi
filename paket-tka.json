@@ -1,0 +1,27 @@
+{
+  "kiriman": 1,
+  "tanggal": "2027-01-01",
+  "ukuran": 133077,
+  "sidik": "bb8703243890e4c99e7a653d52bf6537ef0343e86d0f6da4caf0b708d11ef79e",
+  "url": "https://raw.githubusercontent.com/edunexaPro/spjku-lisensi/paket-1/paket.edxsoal",
+  "dasar": "8.1.9",
+  "paket": {
+    "SD-BIN-002": 1,
+    "SD-BIN-003": 1,
+    "SD-BIN-004": 1,
+    "SD-BIN-005": 1,
+    "SD-MAT-002": 1,
+    "SD-MAT-003": 1,
+    "SD-MAT-004": 1,
+    "SD-MAT-005": 1,
+    "SMP-BIN-002": 1,
+    "SMP-BIN-003": 1,
+    "SMP-BIN-004": 1,
+    "SMP-BIN-005": 1,
+    "SMP-MAT-002": 1,
+    "SMP-MAT-003": 1,
+    "SMP-MAT-004": 1,
+    "SMP-MAT-005": 1
+  },
+  "izin": ""
+}
